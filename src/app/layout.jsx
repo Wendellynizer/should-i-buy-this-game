@@ -36,7 +36,8 @@ export const metadata = {
 };
 
 export default async function RootLayout({ children }) {
-  const requestId = await cookies().get("x-request-id")?.value;
+  const cookieStore = await cookies();        // ✅ await cookies first
+  const requestId = cookieStore.get("x-request-id")?.value;
 
   return (
     <html lang="en">
