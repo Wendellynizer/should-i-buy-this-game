@@ -1,0 +1,5 @@
+{
+  "/api/proxy/route": "app/api/proxy/route.js",
+  "/api/logger/route": "app/api/logger/route.js",
+  "/page": "app/page.js"
+}
